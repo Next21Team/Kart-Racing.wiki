@@ -92,3 +92,11 @@ targetname: kart_preptarget
 **Prepare target** is used to create your own character selection room and a **trigger_camera** aimed at that entity. This entity works in conjunction with [prepare position](#prepare-position) entity.
 
 <img width="1280" alt="Prepare target" src="https://github.com/user-attachments/assets/6edb96b2-763a-4084-9ae0-2ccebbf22e82" />
+
+# Events
+This section presents game events that can be processed on the map.
+
+## Change path direction
+This event is called when the driving direction is changed, which occurs when the `kart_reverse_available` cvar is enabled. During the event, entities with the following targetnames are activated:
+* **`kart_chpath_direct`** - direct (default) path
+* **`kart_chpath_reverse`** - reverse path
