@@ -68,12 +68,24 @@ targetname: reset
 ```
 Upon entering a reset zone, the racer is teleported to the [reset point](#reset-point). These zones are created to define the area of ​​the level that "kills" the racer.
 
+## Booster
+```
+classname: trigger_multiple
+targetname: kart_booster
+```
+Booster slows down the car when the driver drives on it. The **scale** value determines how much the car's top speed should be multiplied by. For example, a **scale** value of 0.5 will slow the player down by 2 times, while a value of 2.0 will speed it up by 2 times.
+
+The booster can be used as a pulse acceleration in a specific direction. To do this, create an **info_target** with the required **angles** and assign it as a **target**. Keep in mind that the created **info_target** will be deleted by the mod when the game starts, so use it as a temporary entity.
+
+<img width="1280" alt="Booster" src="https://github.com/user-attachments/assets/16731f21-6dd5-4b32-8790-712db781794f" />
+<img width="1280" alt="Booster's target" src="https://github.com/user-attachments/assets/aae623b8-f94f-4acd-9dde-22a9efd89140" />
+
 ## Grass
 ```
 classname: trigger_multiple
 targetname: kart_grass
 ```
-Grass slows down the car when the driver drives on it.
+Grass is equivalent to a [booster](#booster) with a **scale** value of 0.5.
 
 ## Prepare position
 ```
