@@ -21,7 +21,7 @@ classname: info_target
 targetname: car_start%number%
 ```
 
-Before the race begins, racers appear in front of the finish checkpoint. Their coordinates and direction are determined by start points. The server supports up to 32 players, so 32 points must be created. Each point must have a unique targetname: **`car_start1`**, **`car_start2`**, etc. The recommended distance between points is 64 units. The distance above the road is approximately 48 units. Keep in mind the angle of the start point, which faces the finish checkpoint.
+Before the race begins, racers appear in front of the finish checkpoint. Their coordinates and direction are determined by start points. The server supports up to 32 players, so 32 points must be created. Each point must have a unique targetname: **`car_start01`**, **`car_start02`**, etc. The recommended distance between points is 64 units. The distance above the road is approximately 48 units. Keep in mind the angle of the start point, which faces the finish checkpoint.
 
 The default player spawn points (**`info_player_deathmatch`** and **`info_player_start`**) should be hidden outside the race track. There should also be 32 of them. Using only the **`info_player_start entity`** class is sufficient.
 
